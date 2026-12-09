@@ -9,7 +9,7 @@ export function StaffAppClientProfile({ clientJob, jobs, onBack, backLabel, onJo
 }) {
   const [tab, setTab] = useState('Details');
   const [editing, setEditing] = useState(false);
-  const [client, setClient] = useState({ name: clientJob.client, company: '', email: clientJob.client.toLowerCase().replace(/\s+/g, '.') + '@example.com', phone: '(512) 555-0104', address: clientJob.address });
+  const [client, setClient] = useState({ name: clientJob.client, company: '', email: 'name@example.com', phone: '(555) 555-5555', address: clientJob.address });
   const [document, setDocument] = useState('');
   const dialog = useRef<HTMLDialogElement>(null);
   const clientJobs = jobs.filter(job => job.client === clientJob.client);

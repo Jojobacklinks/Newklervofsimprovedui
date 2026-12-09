@@ -4,7 +4,7 @@ import { StaffAppPageHeading } from './StaffAppPageHeading';
 import './StaffAppSettings.css';
 
 export function StaffAppSettings({ onBack }: { onBack: () => void }) {
-  const [profile, setProfile] = useState({ firstName: 'Paonda', lastName: 'Pulaor', email: 'paonda@example.com', phone: '(512) 555-0123', address: '123 Main St, Austin, TX 78701' });
+  const [profile, setProfile] = useState({ firstName: 'Paonda', lastName: 'Pulaor', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' });
   const [notice, setNotice] = useState('');
   const [photo, setPhoto] = useState<string | null>(null);
   const [error, setError] = useState('');

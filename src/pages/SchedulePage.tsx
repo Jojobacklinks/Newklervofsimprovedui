@@ -21,13 +21,13 @@ const availableTags = ['Urgent', 'New', 'Quick'];
 
 // Mock client database for autocomplete
 const mockClientDatabase = [
-  { id: 'C-101', name: 'John Smith', email: 'john.smith@email.com', phone: '(555) 123-4567', address: '123 Main Street, Springfield, IL 62701' },
-  { id: 'C-102', name: 'John Smith', email: 'johnsmith99@gmail.com', phone: '(555) 987-6543', address: '456 Oak Avenue, Chicago, IL 60614' },
-  { id: 'C-103', name: 'Sarah Johnson', email: 'sarah.j@company.com', phone: '(555) 234-5678', address: '789 Pine Road, Naperville, IL 60540' },
-  { id: 'C-104', name: 'Michael Chen', email: 'mchen@business.com', phone: '(555) 345-6789', address: '321 Elm Street, Aurora, IL 60506' },
-  { id: 'C-105', name: 'Emily Davis', email: 'emily.davis@home.net', phone: '(555) 456-7890', address: '654 Maple Drive, Joliet, IL 60431' },
-  { id: 'C-106', name: 'Robert Williams', email: 'rwilliams@email.com', phone: '(555) 567-8901', address: '987 Cedar Lane, Rockford, IL 61101' },
-  { id: 'C-107', name: 'Jennifer Martinez', email: 'jmartinez@company.org', phone: '(555) 678-9012', address: '147 Birch Court, Peoria, IL 61602' },
+  { id: 'C-101', name: 'John Smith', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-102', name: 'John Smith', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-103', name: 'Sarah Johnson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-104', name: 'Michael Chen', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-105', name: 'Emily Davis', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-106', name: 'Robert Williams', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-107', name: 'Jennifer Martinez', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
 ];
 
 // Mock inventory database
@@ -2116,8 +2116,8 @@ export function SchedulePage() {
                       id: jobId,
                       tags: jobTags,
                       client: selectedClient?.name || 'Client',
-                      clientEmail: selectedClient?.email || 'no-email@example.com',
-                      clientPhone: selectedClient?.phone || '(000) 000-0000',
+                      clientEmail: selectedClient?.email || 'name@example.com',
+                      clientPhone: selectedClient?.phone || '(555) 555-5555',
                       jobType: jobType || 'Service',
                       jobStatus: 'Scheduled' as const,
                       duration: duration,

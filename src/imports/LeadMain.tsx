@@ -1260,7 +1260,7 @@ function Container32() {
 function Container33() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">michael.roberts@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }
@@ -1489,7 +1489,7 @@ function Container40() {
 function Container41() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">sarah.martinez@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }
@@ -1718,7 +1718,7 @@ function Container48() {
 function Container49() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">david.chen@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }
@@ -1947,7 +1947,7 @@ function Container56() {
 function Container57() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">jennifer.wilson@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }
@@ -2176,7 +2176,7 @@ function Container64() {
 function Container65() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">robert.thompson@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }
@@ -2405,7 +2405,7 @@ function Container72() {
 function Container73() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">amanda.lee@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }
@@ -2634,7 +2634,7 @@ function Container80() {
 function Container81() {
   return (
     <div className="content-stretch flex h-[20px] items-start overflow-clip relative shrink-0 w-full" data-name="Container">
-      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">james.anderson@email.com</p>
+      <p className="font-['Poppins:Regular',sans-serif] leading-[20px] not-italic relative shrink-0 text-[#6a7282] text-[14px]">name@example.com</p>
     </div>
   );
 }

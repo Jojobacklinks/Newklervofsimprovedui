@@ -320,14 +320,7 @@ export function JobDetailsPageV2() {
   ];
 
   // Mock address database
-  const mockAddresses = [
-    '123 Main Street, Los Angeles, CA 90001',
-    '456 Oak Avenue, San Francisco, CA 94102',
-    '789 Pine Road, San Diego, CA 92101',
-    '321 Elm Street, Sacramento, CA 95814',
-    '654 Maple Drive, San Jose, CA 95113',
-    '987 Cedar Lane, Fresno, CA 93721'
-  ];
+  const mockAddresses = ['123 Main Street, Anytown, TX 78634'];
 
   // Filter inventory based on search
   const filteredInventory = inventoryDatabase.filter(item =>
@@ -3655,8 +3648,8 @@ export function JobDetailsPageV2() {
                     {/* Left: Company Info */}
                     <div>
                       <h3 className="font-semibold text-[#051046] text-lg mb-1">KL Plumbing</h3>
-                      <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                      <p className="text-sm text-[#051046]">5555555555</p>
+                      <p className="text-sm text-[#051046]">name@example.com</p>
+                      <p className="text-sm text-[#051046]">(555) 555-5555</p>
                     </div>
 
                     {/* Right: Estimate Details */}
@@ -3891,8 +3884,8 @@ export function JobDetailsPageV2() {
                     {/* Left: Company Info */}
                     <div>
                       <h3 className="font-semibold text-[#051046] text-lg mb-1">KL Plumbing</h3>
-                      <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                      <p className="text-sm text-[#051046]">5555555555</p>
+                      <p className="text-sm text-[#051046]">name@example.com</p>
+                      <p className="text-sm text-[#051046]">(555) 555-5555</p>
                     </div>
 
                     {/* Right: Invoice Details */}

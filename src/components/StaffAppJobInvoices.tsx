@@ -1,3 +1,4 @@
+import { SAMPLE_EMAIL, SAMPLE_PHONE } from '../data/sampleContact';
 import { StaffAppInvoiceItemPicker } from './StaffAppInvoiceItemPicker';
 import { useEffect, useRef, useState } from 'react';
 import { ChevronRight, FileText, Plus, Trash2, X } from 'lucide-react';
@@ -18,8 +19,8 @@ export function StaffAppJobInvoices({ job, complete }: { job: { id: string; clie
   const [date, setDate] = useState(localDate);
   const nextNumber = useRef(1);
   const invoiceNumber = 'I-' + job.id.slice(2) + '-' + nextNumber.current;
-  const phone = '(512) 555-0104';
-  const email = job.client.toLowerCase().replace(/\s+/g, '.') + '@example.com';
+  const phone = SAMPLE_PHONE;
+  const email = SAMPLE_EMAIL;
   const [selected, setSelected] = useState<Invoice | null>(null);
   const [mode, setMode] = useState('');
   const [method, setMethod] = useState('');

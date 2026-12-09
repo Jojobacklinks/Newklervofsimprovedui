@@ -61,9 +61,9 @@ export default function CustomerPortalPage() {
       status: 'Pending',
       total: 2500,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Kitchen Renovation - Cabinet Installation',
       items: [
         { id: 1, description: 'Custom Kitchen Cabinets', notes: 'Premium oak finish', quantity: 1, price: 1800, taxable: true },
@@ -90,9 +90,9 @@ export default function CustomerPortalPage() {
       status: 'Due',
       total: 1850,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Bathroom Plumbing Repair',
       items: [
         { id: 1, description: 'Pipe Replacement', notes: 'Copper piping', quantity: 1, price: 450, taxable: true },
@@ -113,9 +113,9 @@ export default function CustomerPortalPage() {
       status: 'Paid',
       total: 950,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'HVAC Filter Replacement',
       items: [
         { id: 1, description: 'HVAC Filters (Premium)', notes: 'HEPA filters', quantity: 3, price: 45, taxable: true },
@@ -134,9 +134,9 @@ export default function CustomerPortalPage() {
       status: 'Pending',
       total: 3200,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Electrical Panel Upgrade',
       items: [
         { id: 1, description: '200A Electrical Panel', notes: 'Commercial grade', quantity: 1, price: 1200, taxable: true },
@@ -156,9 +156,9 @@ export default function CustomerPortalPage() {
       status: 'Due',
       total: 725,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Window Installation',
       items: [
         { id: 1, description: 'Double Pane Window', notes: 'Energy efficient', quantity: 2, price: 300, taxable: true },
@@ -176,9 +176,9 @@ export default function CustomerPortalPage() {
       status: 'Due',
       total: 540,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'General plumbing repair invoice',
       items: [
         { id: 1, description: 'Valve Replacement', notes: 'Standard shutoff valve replacement', quantity: 1, price: 240, taxable: true },
@@ -198,9 +198,9 @@ export default function CustomerPortalPage() {
       status: 'Approved',
       total: 1290,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Annual maintenance membership renewal',
       items: [
         { id: 1, description: 'Annual Maintenance Membership', notes: '12-month recurring service plan', quantity: 1, price: 1290, taxable: false },
@@ -222,9 +222,9 @@ export default function CustomerPortalPage() {
       status: 'Due',
       total: 1290,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Invoice created from approved service plan estimate',
       items: [
         { id: 1, description: 'Annual Maintenance Membership', notes: 'Converted from approved service plan estimate', quantity: 1, price: 1290, taxable: false },
@@ -245,9 +245,9 @@ export default function CustomerPortalPage() {
       status: 'Declined',
       total: 680,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Follow-up repair estimate for secondary fixture replacement',
       items: [
         { id: 1, description: 'Fixture Replacement', notes: 'Secondary bathroom replacement option', quantity: 1, price: 480, taxable: true },
@@ -267,9 +267,9 @@ export default function CustomerPortalPage() {
       status: 'Refunded',
       total: 410,
       customerName: 'John Smith',
-      customerAddress: '123 Main Street, Austin, TX 78701',
-      customerPhone: '(555) 123-4567',
-      customerEmail: 'john.smith@email.com',
+      customerAddress: '123 Main Street, Anytown, TX 78634',
+      customerPhone: '(555) 555-5555',
+      customerEmail: 'name@example.com',
       jobDescription: 'Returned replacement part credit',
       items: [
         { id: 1, description: 'Replacement Part Credit', notes: 'Customer refunded after part return', quantity: 1, price: 410, taxable: false },
@@ -409,7 +409,7 @@ export default function CustomerPortalPage() {
                 style={{ boxShadow: 'rgba(226, 232, 240, 0.8) 0px 4px 16px 2px' }}>
                 <p className="text-xs text-gray-400 mb-1">Call us at</p>
                 <a
-                  href="tel:5555555555"
+                  href="tel:+15555555555"
                   className="flex items-center gap-2 font-semibold text-sm pointer-events-auto"
                   style={{ color: '#9473ff' }}
                 >
@@ -526,8 +526,8 @@ export default function CustomerPortalPage() {
                       {/* Left: Company Info */}
                       <div>
                         <h3 className="font-semibold text-[#051046] text-lg mb-1">My Plumber Company</h3>
-                        <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                        <p className="text-sm text-[#051046]">5555555555</p>
+                        <p className="text-sm text-[#051046]">name@example.com</p>
+                        <p className="text-sm text-[#051046]">(555) 555-5555</p>
                       </div>
 
                       {/* Right: Estimate/Invoice Details */}

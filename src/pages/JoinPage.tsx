@@ -490,11 +490,11 @@ export function JoinPage() {
                   </a>
                   , which includes the mandatory arbitration clause. You also confirm that you have perused our Privacy Policy. Moreover, you consent to the possibility of receiving marketing SMS messages and calls related to our business, facilitated by an automated dialer, to the provided phone number for promotional purposes. Your permission to receive these communications is not a prerequisite for using our services. Should you choose not to grant consent, you have the option to opt-out by dialing{' '}
                   <a 
-                    href="tel:+15127771656"
+                    href="tel:+15555555555"
                     className="underline"
                     style={{ color: '#9473ff' }}
                   >
-                    (512) 777-1656
+                    (555) 555-5555
                   </a>
                   .
                 </label>

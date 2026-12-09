@@ -21,13 +21,13 @@ const teamMemberAvailability: { [key: string]: string } = {
 
 // Mock client database for autocomplete
 const mockClientDatabase = [
-  { id: '1', name: 'John Smith', email: 'john.smith@email.com', phone: '(555) 123-4567', address: '123 Main Street, Springfield, IL 62701' },
-  { id: '2', name: 'John Smith', email: 'johnsmith99@gmail.com', phone: '(555) 987-6543', address: '456 Oak Avenue, Chicago, IL 60614' },
-  { id: '3', name: 'Sarah Johnson', email: 'sarah.j@company.com', phone: '(555) 234-5678', address: '789 Pine Road, Naperville, IL 60540' },
-  { id: '4', name: 'Michael Chen', email: 'mchen@business.com', phone: '(555) 345-6789', address: '321 Elm Street, Aurora, IL 60506' },
-  { id: '5', name: 'Emily Davis', email: 'emily.davis@home.net', phone: '(555) 456-7890', address: '654 Maple Drive, Peoria, IL 61602' },
-  { id: '6', name: 'Robert Williams', email: 'rwilliams@email.com', phone: '(555) 567-8901', address: '987 Cedar Lane, Rockford, IL 61101' },
-  { id: '7', name: 'Jennifer Martinez', email: 'jmartinez@company.org', phone: '(555) 678-9012', address: '246 Birch Court, Champaign, IL 61820' },
+  { id: '1', name: 'John Smith', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '2', name: 'John Smith', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '3', name: 'Sarah Johnson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '4', name: 'Michael Chen', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '5', name: 'Emily Davis', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '6', name: 'Robert Williams', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '7', name: 'Jennifer Martinez', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
 ];
 
 interface AddLeadModalProps {
@@ -353,7 +353,7 @@ export function AddLeadModal({ isOpen, onClose, onAddLead }: AddLeadModalProps) 
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                 className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-sm text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
-                placeholder="(555) 123-4567"
+                placeholder="(555) 555-5555"
               />
               {/* SMS Consent Notice */}
               <div className="mt-3 p-3 bg-gray-50 rounded-[15px] border border-gray-200">
@@ -384,7 +384,7 @@ export function AddLeadModal({ isOpen, onClose, onAddLead }: AddLeadModalProps) 
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-sm text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
-                placeholder="john@example.com"
+                placeholder="name@example.com"
               />
             </div>
 
@@ -398,7 +398,7 @@ export function AddLeadModal({ isOpen, onClose, onAddLead }: AddLeadModalProps) 
                 value={formData.address}
                 onChange={(e) => setFormData({ ...formData, address: e.target.value })}
                 className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-sm text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
-                placeholder="123 Main St, Anytown, USA"
+                placeholder="123 Main Street, Anytown, TX 78634"
               />
             </div>
 

@@ -1,3 +1,4 @@
+import { readStoredServicePlans } from '../data/sampleContact';
 import { getPreferredServicePlanTerms } from '../hooks/useServicePlanTerms';
 import { hasServicePlanTerms, ServicePlanTermsContent } from '../components/ServicePlanTermsContent';
 import { useInventoryPlans, type InventoryPlan } from '../hooks/useInventoryPlans';
@@ -14,14 +15,14 @@ const CUSTOM_SERVICE_PLANS_STORAGE_KEY = 'klervo-custom-service-plan-services';
 
 // Mock client database for autocomplete
 const mockClientDatabase = [
-  { id: 'C-101', name: 'Sarah Johnson', email: 'sarah.johnson@email.com', phone: '(512) 555-0123', address: '123 Main St, Austin, TX 78701' },
-  { id: 'C-102', name: 'Michael Roberts', email: 'michael@robertsconstruction.com', phone: '(555) 123-4567', address: '123 Main St, Anytown, USA' },
-  { id: 'C-103', name: 'David Chen', email: 'david@chenindustries.com', phone: '(555) 456-7890', address: '789 Oak St, Thirtown, USA' },
-  { id: 'C-104', name: 'Emily Davis', email: 'emily.davis@email.com', phone: '(555) 333-4444', address: '505 Walnut St, Eighttown, USA' },
-  { id: 'C-105', name: 'Robert Thompson', email: 'robert@thompsonent.com', phone: '(555) 654-3210', address: '202 Maple St, Fivetown, USA' },
-  { id: 'C-106', name: 'Amanda Lee', email: 'amanda.lee@email.com', phone: '(555) 111-2222', address: '303 Birch St, Sixtown, USA' },
-  { id: 'C-107', name: 'Christopher Moore', email: 'chris@mooresolutions.com', phone: '(555) 444-5555', address: '606 Spruce St, Ninetown, USA' },
-  { id: 'C-108', name: 'Lisa Anderson', email: 'lisa.anderson@email.com', phone: '(555) 555-6666', address: '707 Ash St, Tentown, USA' },
+  { id: 'C-101', name: 'Sarah Johnson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-102', name: 'Michael Roberts', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-103', name: 'David Chen', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-104', name: 'Emily Davis', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-105', name: 'Robert Thompson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-106', name: 'Amanda Lee', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-107', name: 'Christopher Moore', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: 'C-108', name: 'Lisa Anderson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
 ];
 
 
@@ -275,7 +276,7 @@ export function ServicePlansPage() {
   // Sample data for Service Plans (Stripe subscriptions)
   const [allServicePlans, setServicePlans] = useState<ServicePlan[]>(() => {
     try {
-      const stored = JSON.parse(window.localStorage.getItem('klervo-service-plans') || 'null');
+      const stored = readStoredServicePlans();
       if (Array.isArray(stored)) return stored;
     } catch { /* Use initial plans when storage is unavailable. */ }
     return [
@@ -283,9 +284,9 @@ export function ServicePlansPage() {
       id: 'S-101',
       customerId: 'C-101',
       clientName: 'Sarah Johnson',
-      clientEmail: 'sarah.johnson@email.com',
-      propertyAddress: '123 Main St, Austin, TX 78701',
-      phone: '(512) 555-0123',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Annual HVAC Maintenance',
       serviceDescription: 'Complete HVAC system inspection and maintenance',
       price: 499,
@@ -311,9 +312,9 @@ export function ServicePlansPage() {
       id: 'S-102',
       customerId: 'C-102',
       clientName: 'Michael Chen',
-      clientEmail: 'michael.chen@email.com',
-      propertyAddress: '456 Oak Ave, Round Rock, TX 78664',
-      phone: '(512) 555-0456',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Quarterly Plumbing Check',
       serviceDescription: 'Comprehensive plumbing inspection and maintenance',
       price: 799,
@@ -339,9 +340,9 @@ export function ServicePlansPage() {
       id: 'S-103',
       customerId: 'C-103',
       clientName: 'Emily Rodriguez',
-      clientEmail: 'emily.rodriguez@email.com',
-      propertyAddress: '789 Pine Rd, Georgetown, TX 78626',
-      phone: '(512) 555-0789',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Monthly Lawn Care',
       serviceDescription: 'Professional lawn maintenance and care',
       price: 100,
@@ -367,9 +368,9 @@ export function ServicePlansPage() {
       id: 'S-104',
       customerId: 'C-104',
       clientName: 'David Kim',
-      clientEmail: 'david.kim@email.com',
-      propertyAddress: '321 Elm St, Cedar Park, TX 78613',
-      phone: '(512) 555-0321',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Quarterly Pool Service',
       serviceDescription: 'Pool cleaning and chemical balance',
       price: 299,
@@ -395,9 +396,9 @@ export function ServicePlansPage() {
       id: 'S-105',
       customerId: 'C-105',
       clientName: 'Robert Thompson',
-      clientEmail: 'robert@thompsonent.com',
-      propertyAddress: '202 Maple St, Fivetown, USA',
-      phone: '(555) 654-3210',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Bi-Annual Pest Control',
       serviceDescription: 'Interior and exterior pest control treatment',
       price: 350,
@@ -423,9 +424,9 @@ export function ServicePlansPage() {
       id: 'S-106',
       customerId: 'C-106',
       clientName: 'Amanda Lee',
-      clientEmail: 'amanda.lee@email.com',
-      propertyAddress: '303 Birch St, Sixtown, USA',
-      phone: '(555) 111-2222',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Seasonal HVAC Care Plan',
       serviceDescription: 'Two seasonal HVAC tune-ups with priority scheduling and filter checks',
       price: 249,
@@ -1381,7 +1382,7 @@ export function ServicePlansPage() {
                         type="email"
                         value={planForm.clientEmail}
                         onChange={(e) => setPlanForm({ ...planForm, clientEmail: e.target.value })}
-                        placeholder="john@example.com"
+                        placeholder="name@example.com"
                         className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
                       />
                     </div>
@@ -1394,7 +1395,7 @@ export function ServicePlansPage() {
                         type="text"
                         value={planForm.propertyAddress}
                         onChange={(e) => setPlanForm({ ...planForm, propertyAddress: e.target.value })}
-                        placeholder="123 Main St, Austin, TX 78701"
+                        placeholder="123 Main Street, Anytown, TX 78634"
                         className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
                       />
                     </div>
@@ -1405,7 +1406,7 @@ export function ServicePlansPage() {
                         type="tel"
                         value={planForm.phone}
                         onChange={(e) => setPlanForm({ ...planForm, phone: e.target.value })}
-                        placeholder="(512) 555-0123"
+                        placeholder="(555) 555-5555"
                         className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
                       />
                     </div>
@@ -2288,8 +2289,8 @@ export function ServicePlansPage() {
                 {/* Left: Company Info */}
                 <div>
                   <h3 className="font-semibold text-[#051046] text-lg mb-1">KL Plumbing</h3>
-                  <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                  <p className="text-sm text-[#051046]">5555555555</p>
+                  <p className="text-sm text-[#051046]">name@example.com</p>
+                  <p className="text-sm text-[#051046]">(555) 555-5555</p>
                 </div>
 
                 {/* Right: Estimate Details */}
@@ -2440,8 +2441,8 @@ export function ServicePlansPage() {
                 {/* Left: Company Info */}
                 <div>
                   <h3 className="font-semibold text-[#051046] text-lg mb-1">KL Plumbing</h3>
-                  <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                  <p className="text-sm text-[#051046]">5555555555</p>
+                  <p className="text-sm text-[#051046]">name@example.com</p>
+                  <p className="text-sm text-[#051046]">(555) 555-5555</p>
                 </div>
 
                 {/* Right: Invoice Details */}
@@ -2586,8 +2587,8 @@ export function ServicePlansPage() {
                   <div className="mb-8 pb-6 border-b-2 border-[#8b5cf6]">
                     <h1 className="text-3xl font-bold text-[#051046] mb-2">Service Subscription Agreement</h1>
                     <p className="text-sm text-gray-600">Your Company Name</p>
-                    <p className="text-sm text-gray-600">123 Business Street, City, State 12345</p>
-                    <p className="text-sm text-gray-600">Phone: (555) 123-4567 | Email: info@company.com</p>
+                    <p className="text-sm text-gray-600">123 Main Street, Anytown, TX 78634</p>
+                    <p className="text-sm text-gray-600">Phone: (555) 555-5555 | Email: name@example.com</p>
                   </div>
                   <div className="grid grid-cols-2 gap-6 mb-8">
                     <div>

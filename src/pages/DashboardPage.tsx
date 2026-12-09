@@ -125,28 +125,28 @@ export function DashboardPage() {
   ];
 
   const todaysLeads = [
-    { id: 'L-101', name: 'Michael Roberts', source: 'Referral', phone: '123-456-7890', time: '10 minutes ago' },
-    { id: 'L-102', name: 'Sarah Martinez', source: 'Online Ad', phone: '987-654-3210', time: '25 minutes ago' },
-    { id: 'L-103', name: 'David Chen', source: 'Trade Show', phone: '555-123-4567', time: '1 hour ago' },
+    { id: 'L-101', name: 'Michael Roberts', source: 'Referral', phone: '(555) 555-5555', time: '10 minutes ago' },
+    { id: 'L-102', name: 'Sarah Martinez', source: 'Online Ad', phone: '(555) 555-5555', time: '25 minutes ago' },
+    { id: 'L-103', name: 'David Chen', source: 'Trade Show', phone: '(555) 555-5555', time: '1 hour ago' },
   ];
 
   const pastJobs = [
-    { id: 1, jobId: 'J-101', customer: 'Jeff Lopez', address: '623 W Front St, Hutto, TX 78634, USA', time: '5 minutes ago', isLate: false },
-    { id: 2, jobId: 'J-102', customer: 'Sarah Martinez', address: '845 Oak Ave, Round Rock, TX 78681, USA', time: '45 minutes ago', isLate: true },
-    { id: 3, jobId: 'J-103', customer: 'Robert Chen', address: '1234 Elm Street, Austin, TX 78701, USA', time: '2 hours ago', isLate: false },
-    { id: 4, jobId: 'J-104', customer: 'Lisa Anderson', address: '567 Pine Road, Georgetown, TX 78626, USA', time: '3 hours ago', isLate: true },
-    { id: 5, jobId: 'J-105', customer: 'Mike Thompson', address: '890 Maple Drive, Cedar Park, TX 78613, USA', time: '5 hours ago', isLate: false },
+    { id: 1, jobId: 'J-101', customer: 'Jeff Lopez', address: '123 Main Street, Anytown, TX 78634', time: '5 minutes ago', isLate: false },
+    { id: 2, jobId: 'J-102', customer: 'Sarah Martinez', address: '123 Main Street, Anytown, TX 78634', time: '45 minutes ago', isLate: true },
+    { id: 3, jobId: 'J-103', customer: 'Robert Chen', address: '123 Main Street, Anytown, TX 78634', time: '2 hours ago', isLate: false },
+    { id: 4, jobId: 'J-104', customer: 'Lisa Anderson', address: '123 Main Street, Anytown, TX 78634', time: '3 hours ago', isLate: true },
+    { id: 5, jobId: 'J-105', customer: 'Mike Thompson', address: '123 Main Street, Anytown, TX 78634', time: '5 hours ago', isLate: false },
   ];
 
   const todaysJobs = [
-    { id: 1, jobId: 'J-106', customer: 'Jeff Lopez', address: '623 W Front St, Hutto, TX 78634, USA', startDate: 'Today', time: '9:00 am', inProgress: true },
-    { id: 2, jobId: 'J-107', customer: 'Amanda White', address: '456 Cedar Lane, Pflugerville, TX 78660, USA', startDate: 'Today', time: '2:30 pm', inProgress: true },
+    { id: 1, jobId: 'J-106', customer: 'Jeff Lopez', address: '123 Main Street, Anytown, TX 78634', startDate: 'Today', time: '9:00 am', inProgress: true },
+    { id: 2, jobId: 'J-107', customer: 'Amanda White', address: '123 Main Street, Anytown, TX 78634', startDate: 'Today', time: '2:30 pm', inProgress: true },
   ];
 
   const futureJobs = [
-    { id: 1, jobId: 'J-108', customer: 'Maria Mcknolen', address: '623 W Front St, Hutto, TX 78634, USA', startDate: 'Tomorrow', time: '3:00 pm' },
-    { id: 2, jobId: 'J-109', customer: 'David Thompson', address: '845 Oak Ave, Round Rock, TX 78681, USA', startDate: 'Tomorrow', time: '5:30 pm' },
-    { id: 3, jobId: 'J-110', customer: 'Jennifer Wilson', address: '234 Willow Creek Dr, Austin, TX 78704, USA', startDate: 'Tomorrow', time: '7:00 pm' },
+    { id: 1, jobId: 'J-108', customer: 'Maria Mcknolen', address: '123 Main Street, Anytown, TX 78634', startDate: 'Tomorrow', time: '3:00 pm' },
+    { id: 2, jobId: 'J-109', customer: 'David Thompson', address: '123 Main Street, Anytown, TX 78634', startDate: 'Tomorrow', time: '5:30 pm' },
+    { id: 3, jobId: 'J-110', customer: 'Jennifer Wilson', address: '123 Main Street, Anytown, TX 78634', startDate: 'Tomorrow', time: '7:00 pm' },
   ];
 
   const topSources = [

@@ -554,8 +554,8 @@ export function EstimatesPage() {
                 {/* Left: Company Info */}
                 <div>
                   <h3 className="font-semibold text-[#051046] text-lg mb-1">KL Plumbing</h3>
-                  <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                  <p className="text-sm text-[#051046]">5555555555</p>
+                  <p className="text-sm text-[#051046]">name@example.com</p>
+                  <p className="text-sm text-[#051046]">(555) 555-5555</p>
                 </div>
 
                 {/* Right: Estimate Details */}
@@ -588,8 +588,8 @@ export function EstimatesPage() {
                   <h4 className="font-semibold text-[#051046] mb-2">Prepared For:</h4>
                   <p className="text-sm text-[#051046]">{selectedEstimate.client}</p>
                   <p className="text-sm text-[#051046]">Client Address</p>
-                  <p className="text-sm text-[#051046]">(555) 123-4567</p>
-                  <p className="text-sm text-[#051046]">client@email.com</p>
+                  <p className="text-sm text-[#051046]">(555) 555-5555</p>
+                  <p className="text-sm text-[#051046]">name@example.com</p>
                 </div>
 
                 {/* Service Location */}
@@ -597,8 +597,8 @@ export function EstimatesPage() {
                   <h4 className="font-semibold text-[#051046] mb-2">Service location:</h4>
                   <p className="text-sm text-[#051046]">{selectedEstimate.client}</p>
                   <p className="text-sm text-[#051046]">Service Address</p>
-                  <p className="text-sm text-[#051046]">(555) 123-4567</p>
-                  <p className="text-sm text-[#051046]">client@email.com</p>
+                  <p className="text-sm text-[#051046]">(555) 555-5555</p>
+                  <p className="text-sm text-[#051046]">name@example.com</p>
                 </div>
               </div>
 

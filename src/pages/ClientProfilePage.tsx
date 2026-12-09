@@ -85,14 +85,14 @@ interface ServicePlanSubscription {
 
 // Mock client database for autocomplete
 const mockClientDatabase = [
-  { id: '1', name: 'Sarah Johnson', email: 'sarah.johnson@email.com', phone: '(512) 555-0123', address: '123 Main St, Austin, TX 78701' },
-  { id: '2', name: 'Michael Roberts', email: 'michael@robertsconstruction.com', phone: '(555) 123-4567', address: '123 Main St, Anytown, USA' },
-  { id: '3', name: 'David Chen', email: 'david@chenindustries.com', phone: '(555) 456-7890', address: '789 Oak St, Thirtown, USA' },
-  { id: '4', name: 'Emily Davis', email: 'emily.davis@email.com', phone: '(555) 333-4444', address: '505 Walnut St, Eighttown, USA' },
-  { id: '5', name: 'Robert Thompson', email: 'robert@thompsonent.com', phone: '(555) 654-3210', address: '202 Maple St, Fivetown, USA' },
-  { id: '6', name: 'Jennifer Martinez', email: 'jennifer@martinezgroup.com', phone: '(555) 777-8888', address: '303 Birch St, Sixtown, USA' },
-  { id: '7', name: 'Christopher Moore', email: 'chris@mooresolutions.com', phone: '(555) 444-5555', address: '606 Spruce St, Ninetown, USA' },
-  { id: '8', name: 'Lisa Anderson', email: 'lisa.anderson@email.com', phone: '(555) 555-6666', address: '707 Ash St, Tentown, USA' },
+  { id: '1', name: 'Sarah Johnson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '2', name: 'Michael Roberts', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '3', name: 'David Chen', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '4', name: 'Emily Davis', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '5', name: 'Robert Thompson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '6', name: 'Jennifer Martinez', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '7', name: 'Christopher Moore', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
+  { id: '8', name: 'Lisa Anderson', email: 'name@example.com', phone: '(555) 555-5555', address: '123 Main Street, Anytown, TX 78634' },
 ];
 
 
@@ -115,9 +115,9 @@ const mockClients: Client[] = [
     servicePlan: 'Premium Maintenance',
     tags: ['VIP', 'Commercial'],
     totalJobs: 12,
-    address: '123 Main St, Anytown, USA',
-    phone: '(555) 123-4567',
-    email: 'michael@robertsconstruction.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-01-15',
   },
   {
@@ -127,9 +127,9 @@ const mockClients: Client[] = [
     servicePlan: '',
     tags: ['Residential'],
     totalJobs: 3,
-    address: '456 Elm St, Othertown, USA',
-    phone: '(555) 987-6543',
-    email: 'sarah.martinez@email.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-02-20',
   },
   {
@@ -139,9 +139,9 @@ const mockClients: Client[] = [
     servicePlan: 'Basic Service',
     tags: ['Commercial', 'Regular'],
     totalJobs: 8,
-    address: '789 Oak St, Thirtown, USA',
-    phone: '(555) 456-7890',
-    email: 'david@chenindustries.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-01-10',
   },
   {
@@ -151,9 +151,9 @@ const mockClients: Client[] = [
     servicePlan: '',
     tags: ['Residential', 'New'],
     totalJobs: 1,
-    address: '101 Pine St, Fourtown, USA',
-    phone: '(555) 321-6547',
-    email: 'jennifer.wilson@email.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-03-05',
   },
   {
@@ -163,9 +163,9 @@ const mockClients: Client[] = [
     servicePlan: 'Premium Maintenance',
     tags: ['VIP', 'Commercial'],
     totalJobs: 15,
-    address: '202 Maple St, Fivetown, USA',
-    phone: '(555) 654-3210',
-    email: 'robert@thompsonent.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2023-12-01',
   },
   {
@@ -175,9 +175,9 @@ const mockClients: Client[] = [
     servicePlan: 'Basic Service',
     tags: ['Residential'],
     totalJobs: 5,
-    address: '303 Birch St, Sixtown, USA',
-    phone: '(555) 111-2222',
-    email: 'amanda.lee@email.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-02-14',
   },
   {
@@ -187,9 +187,9 @@ const mockClients: Client[] = [
     servicePlan: '',
     tags: ['Commercial'],
     totalJobs: 2,
-    address: '404 Cedar St, Seventown, USA',
-    phone: '(555) 222-3333',
-    email: 'james@pattersonholdings.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-03-10',
   },
   {
@@ -199,9 +199,9 @@ const mockClients: Client[] = [
     servicePlan: 'Premium Maintenance',
     tags: ['Residential', 'VIP'],
     totalJobs: 9,
-    address: '505 Walnut St, Eighttown, USA',
-    phone: '(555) 333-4444',
-    email: 'emily.davis@email.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-01-25',
   },
   {
@@ -211,9 +211,9 @@ const mockClients: Client[] = [
     servicePlan: 'Basic Service',
     tags: ['Commercial', 'Regular'],
     totalJobs: 6,
-    address: '606 Spruce St, Ninetown, USA',
-    phone: '(555) 444-5555',
-    email: 'chris@mooresolutions.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-02-01',
   },
   {
@@ -223,9 +223,9 @@ const mockClients: Client[] = [
     servicePlan: '',
     tags: ['Residential', 'New'],
     totalJobs: 1,
-    address: '707 Ash St, Tentown, USA',
-    phone: '(555) 555-6666',
-    email: 'lisa.anderson@email.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-03-15',
   },
   {
@@ -235,9 +235,9 @@ const mockClients: Client[] = [
     servicePlan: 'Premium Maintenance',
     tags: ['Commercial', 'VIP'],
     totalJobs: 11,
-    address: '808 Poplar St, Eleventown, USA',
-    phone: '(555) 666-7777',
-    email: 'daniel@brownassociates.com',
+    address: '123 Main Street, Anytown, TX 78634',
+    phone: '(555) 555-5555',
+    email: 'name@example.com',
     created: '2024-01-05',
   },
 ];
@@ -488,9 +488,9 @@ export function ClientProfilePage() {
       planName: 'Premium Maintenance',
       status: 'Active',
       clientName: 'Michael Roberts',
-      clientEmail: 'michael@robertsconstruction.com',
-      propertyAddress: '123 Main St, Anytown, USA',
-      phone: '(555) 123-4567',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Premium Maintenance',
       serviceDescription: 'Priority recurring maintenance plan with scheduled inspection visits.',
       startDate: '2024-01-01',
@@ -509,9 +509,9 @@ export function ClientProfilePage() {
       planName: 'Basic Service',
       status: 'Active',
       clientName: 'Michael Roberts',
-      clientEmail: 'michael@robertsconstruction.com',
-      propertyAddress: '123 Main St, Anytown, USA',
-      phone: '(555) 123-4567',
+      clientEmail: 'name@example.com',
+      propertyAddress: '123 Main Street, Anytown, TX 78634',
+      phone: '(555) 555-5555',
       serviceName: 'Basic Service',
       serviceDescription: 'Recurring essential service plan with routine scheduled visits.',
       startDate: '2024-02-15',
@@ -1608,7 +1608,7 @@ export function ClientProfilePage() {
                         type="email"
                         value={planForm.clientEmail}
                         onChange={(e) => setPlanForm({ ...planForm, clientEmail: e.target.value })}
-                        placeholder="john@example.com"
+                        placeholder="name@example.com"
                         className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
                       />
                     </div>
@@ -1621,7 +1621,7 @@ export function ClientProfilePage() {
                         type="text"
                         value={planForm.propertyAddress}
                         onChange={(e) => setPlanForm({ ...planForm, propertyAddress: e.target.value })}
-                        placeholder="123 Main St, Austin, TX 78701"
+                        placeholder="123 Main Street, Anytown, TX 78634"
                         className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
                       />
                     </div>
@@ -1632,7 +1632,7 @@ export function ClientProfilePage() {
                         type="tel"
                         value={planForm.phone}
                         onChange={(e) => setPlanForm({ ...planForm, phone: e.target.value })}
-                        placeholder="(512) 555-0123"
+                        placeholder="(555) 555-5555"
                         className="w-full px-4 py-2 border border-[#e8e8e8] rounded-[15px] text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
                       />
                     </div>
@@ -2164,8 +2164,8 @@ export function ClientProfilePage() {
                 <div className="mb-8 pb-6 border-b-2 border-[#8b5cf6]">
                   <h1 className="text-3xl font-bold text-[#051046] mb-2">INVOICE</h1>
                     <p className="text-sm text-[#051046]">KL Plumbing</p>
-                    <p className="text-sm text-[#051046]">huexdesigns@gmail.com</p>
-                    <p className="text-sm text-[#051046]">5555555555</p>
+                    <p className="text-sm text-[#051046]">name@example.com</p>
+                    <p className="text-sm text-[#051046]">(555) 555-5555</p>
                   </div>
                   <div className="grid grid-cols-2 gap-6 mb-8">
                     <div>

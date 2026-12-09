@@ -32,9 +32,9 @@ export function SettingsPage() {
   const [stripeStatus, setStripeStatus] = useState<'not-connected' | 'incomplete' | 'connected'>('not-connected');
   const [firstName, setFirstName] = useState('John');
   const [lastName, setLastName] = useState('Smith');
-  const [email, setEmail] = useState('john.smith@example.com');
-  const [phone, setPhone] = useState('(512) 555-0123');
-  const [address, setAddress] = useState('123 Main St, Austin, TX 78701');
+  const [email, setEmail] = useState('name@example.com');
+  const [phone, setPhone] = useState('(555) 555-5555');
+  const [address, setAddress] = useState('123 Main Street, Anytown, TX 78634');
   const [currentPassword, setCurrentPassword] = useState('');
   const [newPassword, setNewPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
@@ -45,7 +45,7 @@ export function SettingsPage() {
   const [companyName, setCompanyName] = useState('My Plumber Company');
   const [companySize, setCompanySize] = useState('2 - 5');
   const [googleReviewLink, setGoogleReviewLink] = useState('');
-  const [companyAddress, setCompanyAddress] = useState('456 Business Blvd, Austin, TX 78701');
+  const [companyAddress, setCompanyAddress] = useState('123 Main Street, Anytown, TX 78634');
   const [primaryIndustry, setPrimaryIndustry] = useState('Plumbing');
   const [companyLogoImage, setCompanyLogoImage] = useState<string | null>(companyLogo);
   const [companyTimezone, setCompanyTimezone] = useState(() => {

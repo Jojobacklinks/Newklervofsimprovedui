@@ -589,7 +589,7 @@ export function LeadDetailModal({ lead, isOpen, onClose, onUpdateStage, onUpdate
                         value={editEmail}
                         onChange={(e) => setEditEmail(e.target.value)}
                         className="w-full px-4 py-2 bg-white border border-[#e8e8e8] rounded-[15px] text-sm text-[#051046] focus:outline-none focus:ring-2 focus:ring-purple-600"
-                        placeholder="email@example.com"
+                        placeholder="name@example.com"
                       />
                     </div>
                   </div>

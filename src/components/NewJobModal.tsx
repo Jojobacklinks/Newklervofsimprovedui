@@ -20,13 +20,13 @@ const availableTags = ['Urgent', 'New', 'Quick'];
 
 // Mock client database for autocomplete
 const mockClientDatabase = [
-  { id: '1', name: 'John Smith', email: 'john.smith@email.com', phone: '(555) 123-4567' },
-  { id: '2', name: 'John Smith', email: 'johnsmith99@gmail.com', phone: '(555) 987-6543' },
-  { id: '3', name: 'Sarah Johnson', email: 'sarah.j@company.com', phone: '(555) 234-5678' },
-  { id: '4', name: 'Michael Brown', email: 'mbrown@business.com', phone: '(555) 345-6789' },
-  { id: '5', name: 'Emily Davis', email: 'emily.davis@email.com', phone: '(555) 456-7890' },
-  { id: '6', name: 'John Williams', email: 'j.williams@work.com', phone: '(555) 567-8901' },
-  { id: '7', name: 'Jessica Miller', email: 'jess.miller@email.com', phone: '(555) 678-9012' },
+  { id: '1', name: 'John Smith', email: 'name@example.com', phone: '(555) 555-5555' },
+  { id: '2', name: 'John Smith', email: 'name@example.com', phone: '(555) 555-5555' },
+  { id: '3', name: 'Sarah Johnson', email: 'name@example.com', phone: '(555) 555-5555' },
+  { id: '4', name: 'Michael Brown', email: 'name@example.com', phone: '(555) 555-5555' },
+  { id: '5', name: 'Emily Davis', email: 'name@example.com', phone: '(555) 555-5555' },
+  { id: '6', name: 'John Williams', email: 'name@example.com', phone: '(555) 555-5555' },
+  { id: '7', name: 'Jessica Miller', email: 'name@example.com', phone: '(555) 555-5555' },
 ];
 
 // Mock inventory database
@@ -321,8 +321,8 @@ export function NewJobModal({
       id: jobId,
       tags: jobTags,
       client: selectedClient?.name || initialData?.clientName || 'Client',
-      clientEmail: selectedClient?.email || initialData?.clientEmail || 'no-email@example.com',
-      clientPhone: selectedClient?.phone || initialData?.clientPhone || '(000) 000-0000',
+      clientEmail: selectedClient?.email || initialData?.clientEmail || 'name@example.com',
+      clientPhone: selectedClient?.phone || initialData?.clientPhone || '(555) 555-5555',
       jobType: jobType || 'Service',
       jobStatus: 'Scheduled' as const,
       duration: duration,
